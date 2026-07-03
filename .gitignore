@@ -1,0 +1,8 @@
+node_modules/
+backend/node_modules/
+src/frontend/node_modules/
+src/frontend/build/
+backend/data/
+backend/financial.db
+.env
+*.db
